@@ -85,6 +85,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             <input name="usuario" id="usuario" type="text" placeholder="Usuario">
             <input name="contrasena" id="contrasena" type="password" placeholder="Contraseña">
             <button type="submit">Login</button>
+            <a href="../Register/register.php">¿No tienes cuenta?</a>
         </form>
 
         <?php if ($mensaje !== ""): ?>

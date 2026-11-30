@@ -51,6 +51,6 @@
             <img src="../imagenes/Logo.png" alt="Logo">
             <p>Sky Sentinel</p>
         </div>
-        <a href="#">Cerrar Sesión</a>
+        <a href="logout.php" >Cerrar Sesión</a>
     </nav>
 </header>

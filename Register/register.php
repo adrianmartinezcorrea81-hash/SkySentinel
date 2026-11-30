@@ -26,6 +26,7 @@
             <input id="correo" name="correo" type="email" placeholder="Correo">
             <input id="contrasena" name="contrasena" type="password" placeholder="Contraseña">
             <button type="submit">Register</button>
+            <a href="../Login/login.php" class="boton-registro" >¿Ya tienes cuenta?</a>
         </form>
     </div>
 <?php 

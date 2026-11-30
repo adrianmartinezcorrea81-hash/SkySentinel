@@ -8,7 +8,7 @@
 </head>
 <body>
     <nav>
-        <a href="">Cerrar Sesión</a>
+        <a href="logout.php">Cerrar Sesión</a>
     </nav>
 
 </body>

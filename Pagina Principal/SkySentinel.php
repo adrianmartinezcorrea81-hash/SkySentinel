@@ -1,4 +1,8 @@
+<?php
+session_start();
+?>
 <!DOCTYPE html>
+
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -22,8 +26,8 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td>Usuario: Usuario</td>
-                            <td>Rol: Rol</td>
+                            <td>Usuario: <?php echo $_SESSION["NombreUsuario"] ?></td>
+                            <td>Rol: <?php echo $_SESSION["idRol"] ?></td>
                         </tr>
                     </tbody>
                 </table>
@@ -116,4 +120,5 @@
 
     </main>
 </body>
+
 </html>

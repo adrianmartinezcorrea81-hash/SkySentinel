@@ -155,3 +155,14 @@ header {
 {
     outline: 1.2px solid #226e22;
 }
+
+.mensaje-error {
+    color: #ff4d4d;
+    background: none;
+    border: none;
+    text-shadow: none;
+    box-shadow: none ;
+    font-size: 1.1rem;
+    margin-top: 10px;
+    text-align: center;
+}

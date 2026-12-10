@@ -89,8 +89,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         </form>
 
         <?php if ($mensaje !== ""): ?>
-            <p style="background:#fff;color:#000;padding:10px;margin:10px 0;"><?php echo $mensaje; ?></p>
+            <p class="efecto-terminal mensaje-error">[ERROR]: <?php echo $mensaje; ?></p>
         <?php endif; ?>
+
     </div>
 </body>
 </html>

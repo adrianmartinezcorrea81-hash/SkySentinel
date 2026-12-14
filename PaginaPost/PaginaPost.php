@@ -1,3 +1,4 @@
+<?php session_start(); ?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -64,15 +65,10 @@
                 <span>Comentarios de la discusión</span>
                 <span class="etiqueta-derecha">CHAT LOG</span>
             </div>
-            <div class="tarjeta-cuerpo lista-filas">
-                <div class="fila-dato">
-                    <span class="texto-blanco">Usuario 01: Giro 90 grados imposible wow</span>
-                    <span class="etiqueta-derecha">03:15:22</span>
-                </div>
-                <div class="fila-dato">
-                    <span class="texto-blanco">Usuario 02: Es un ovni 100%</span>
-                    <span class="etiqueta-derecha">03:15:28</span>
-                </div>
+            <div class="tarjeta-cuerpo lista-filas" id="lista-mensajes"></div>
+            <div class="tarjeta-cuerpo fila-simple">
+                <input type="text" id="comentario" placeholder="ESCRIBE AQUI..." style="flex: 1; margin-right: 10px;">
+                <button type="button" id="btn-enviar" class="btn-neon">ENVIAR</button>
             </div>
         </section>
 
@@ -81,5 +77,7 @@
             <button type="button" class="btn-neon btn-grande">Exportar Video</button>
         </div>
     </main>
-</body>
+    <script src="app.js"></script>
+
+
 </html>
